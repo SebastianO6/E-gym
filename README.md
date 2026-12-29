@@ -10,4 +10,4 @@ A full-stack web application designed to streamline day-to-day operations for gy
 ## Getting Started
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/SebastianO6/](https://github.com/SebastianO6/)SebastianO6.git
+   git clone git@github.com:SebastianO6/E-gym.git
